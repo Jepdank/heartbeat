@@ -1,0 +1,42 @@
+name: heartbeat # Assurez-vous que le nom de votre projet est ici
+description: A new Flutter project. # Ou votre description
+publish_to: 'none' # Facultatif, mais recommandé si vous ne publiez pas sur pub.dev
+version: 1.0.0+1 # Ou votre version
+
+environment:
+  sdk: '>=3.0.0 <4.0.0' # Exemple : compatible avec Dart 3.x.x
+  # Vous pouvez utiliser la suggestion de l'outil si elle correspond à votre SDK actuel :
+  # sdk: '^3.8.0' # Si votre Flutter SDK utilise Dart ~3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  smooth_page_indicator: ^1.1.0
+  share_plus: ^7.2.1
+  fluttertoast: ^8.2.2
+
+  # UI
+  google_fonts: ^6.1.0
+  flutter_svg: ^2.0.9
+
+  # Routing
+  go_router: ^13.2.0
+
+  # State management (choix simple)
+  provider: ^6.1.1
+
+  # HTTP API
+  http: ^1.2.1
+
+  # Animation douce
+  flutter_animate: ^4.4.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^2.0.0 # Ou une version plus récente
+
+flutter:
+  uses-material-design: true
+  # ... autres configurations Flutter (assets, fonts, etc.)
